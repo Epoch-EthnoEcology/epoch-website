@@ -1,0 +1,41 @@
+---
+const path = Astro.url.pathname;
+const normalized = path === '/' ? '/' : `/${path.split('/').filter(Boolean)[0]}/`;
+const links = [
+  { href: '/services/', label: 'Services' },
+  { href: '/approach/', label: 'Approach' },
+  { href: '/experience/', label: 'Experience' },
+  { href: '/about/', label: 'About' }
+];
+---
+<header class="site-header">
+  <div class="header-shell">
+    <a class="header-banner" href="/" aria-label="Epoch EthnoEcology home">
+      <img
+        src="/images/epoch-banner.webp"
+        alt="Epoch EthnoEcology banner showing wildlife emerging from a cave across forest, woodland, and desert landscapes"
+        width="2048"
+        height="682"
+      />
+    </a>
+
+    <div class="nav-panel">
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        {links.map((link) => (
+          <a class:list={{ active: normalized === link.href }} aria-current={normalized === link.href ? 'page' : undefined} href={link.href}>{link.label}</a>
+        ))}
+        <a class:list={{ 'nav-cta': true, active: normalized === '/contact/' }} aria-current={normalized === '/contact/' ? 'page' : undefined} href="/contact/">Discuss a project</a>
+      </nav>
+
+      <details class="mobile-nav">
+        <summary aria-label="Open navigation">Menu</summary>
+        <nav aria-label="Mobile navigation">
+          {links.map((link) => (
+            <a aria-current={normalized === link.href ? 'page' : undefined} href={link.href}>{link.label}</a>
+          ))}
+          <a aria-current={normalized === '/contact/' ? 'page' : undefined} href="/contact/">Discuss a project</a>
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>

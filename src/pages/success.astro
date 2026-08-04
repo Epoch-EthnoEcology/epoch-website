@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import '../styles/pages/contact.css';
+---
+<BaseLayout title="Inquiry sent | Epoch EthnoEcology" description="Confirmation that an Epoch EthnoEcology project inquiry was submitted.">
+  <SiteHeader />
+  <main>
+    <section class="contact-hero" aria-labelledby="success-title">
+      <div class="shell contact-hero-grid">
+        <div>
+          <p class="section-label">Inquiry sent</p>
+          <h1 id="success-title">Thank you.</h1>
+        </div>
+        <div class="contact-direct">
+          <p>Your message has been submitted. Epoch will respond by email.</p>
+          <a class="contact-address" href="/">Return home</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <SiteFooter />
+</BaseLayout>

@@ -1,0 +1,62 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import '../styles/pages/index.css';
+---
+<BaseLayout title="Epoch EthnoEcology | Indigenous Knowledge and Ecological Science" description="Epoch EthnoEcology provides Indigenous Knowledge research, ecological modeling, wildlife management, and technical project development.">
+  <div id="top"></div>
+  <SiteHeader />
+  <main>
+<section aria-labelledby="hero-title" class="hero">
+<img alt="Forested river and waterfall" class="hero-image" decoding="async" height="941" loading="eager" src="/images/hero-waterfall.webp" width="1672"/>
+<div class="hero-overlay"></div>
+<div class="hero-content shell">
+<p class="eyebrow hero-eyebrow">Applied ecology, ethnobiology, indigenous knowledge</p>
+<h1 id="hero-title">Practical ecological science grounded in place and relationships.</h1>
+<p class="hero-lede">Epoch EthnoEcology supports tribes, agencies, researchers, and conservation partners through Indigenous Knowledge research, ecological modeling, wildlife management, and technical project development.</p>
+<div class="hero-actions"><a class="button button-primary" href="/contact/">Discuss a project</a><a class="text-link light-link" href="/services/">Explore services <span aria-hidden="true">↓</span></a></div>
+</div>
+</section>
+<section aria-labelledby="intro-title" class="intro section shell" id="about">
+<p class="section-label">What we do</p>
+<div class="intro-grid">
+<h2 id="intro-title">Research and technical capacity across knowledge systems.</h2>
+<div class="intro-copy"><p>Epoch EthnoEcology is a Mvskoke-owned consulting and research firm working at the intersection of ecological science, Indigenous Knowledge, ethnobiology, and wildlife management.</p><p>We develop rigorous, practical work for projects that require scientific analysis, cultural and historical understanding, or coordination across tribal, academic, agency, and conservation settings.</p></div>
+</div>
+</section>
+<section aria-labelledby="services-title" class="services section" id="services"><div class="shell">
+<div class="section-heading"><div><p class="section-label">Core services</p><h2 id="services-title">Focused expertise, integrated when the project requires it.</h2></div><p>Services can be structured as stand-alone technical scopes, grant-funded partnerships, subcontracts, or coordinated multidisciplinary projects.</p></div>
+<div class="service-grid">
+<article class="service-card"><span class="service-number">01</span><h3>Indigenous Knowledge &amp; Ethnobiology</h3><p>Community-engaged research, interviews, language-centered inquiry, historical synthesis, and culturally responsible documentation of relationships among people, species, and places.</p></article>
+<article class="service-card"><span class="service-number">02</span><h3>Ecological Modeling &amp; Spatial Analysis</h3><p>Species distribution modeling, habitat and recovery analysis, GIS, spatial data synthesis, scenario evaluation, and decision-support products.</p></article>
+<article class="service-card"><span class="service-number">03</span><h3>Wildlife &amp; Natural Resource Management</h3><p>Sensitive-species research, conservation planning, biological review, management strategy, and technical assistance for tribal and public-resource programs.</p></article>
+<article class="service-card"><span class="service-number">04</span><h3>Research, Reporting &amp; Project Development</h3><p>Grant and proposal development, study design, technical reports, scientific manuscripts, partnership coordination, and deliverable-focused project management.</p></article>
+</div>
+</div></section>
+<section aria-labelledby="approach-title" class="approach section" id="approach"><div class="shell approach-grid">
+<div class="approach-heading"><p class="section-label light">Our approach</p><h2 id="approach-title">Scientific rigor without separating ecology from people and place.</h2></div>
+<div class="approach-points"><article><h3>Knowledge is contextual</h3><p>We design methods around the communities, species, landscapes, histories, and decisions that give information meaning.</p></article><article><h3>Methods must match the question</h3><p>Qualitative inquiry, spatial modeling, archival research, field biology, and management analysis are used selectively, not as a generic package.</p></article><article><h3>Products must be usable</h3><p>Work is developed for clear decisions and deliverables: reports, maps, models, proposals, manuscripts, management recommendations, and partnership strategies.</p></article></div>
+</div></section>
+<section aria-labelledby="experience-title" class="experience section shell" id="experience">
+<div class="section-heading experience-heading"><div><p class="section-label">Selected experience</p><h2 id="experience-title">Work spanning cultural research, ecological modeling, and applied management.</h2></div><p>Representative work led or supported by Epoch’s founder. Detailed project descriptions and publications will be added as the portfolio develops.</p></div>
+<div class="experience-list">
+<article class="experience-item"><p class="experience-type">Indigenous Knowledge Research</p><h3>Historical and cultural knowledge of jaguar in the southeastern United States</h3><p>Ethnographic interviews, Mvskoke language research, historical-source synthesis, and biocultural conservation analysis.</p></article>
+<article class="experience-item"><p class="experience-type">Ecological Modeling</p><h3>Continental-scale jaguar distribution and recovery modeling</h3><p>Multi-ensemble species distribution modeling integrating occurrence data, environmental covariates, transferability tests, and recovery-focused interpretation.</p></article>
+<article class="experience-item"><p class="experience-type">Tribal Wildlife Management</p><h3>Sensitive-species research and biological compliance</h3><p>Applied ecological review, species-status research, spatial analysis, management recommendations, and coordination with tribal natural-resource programs.</p></article>
+</div>
+</section>
+<section aria-labelledby="partners-title" class="partners section"><div class="shell"><p class="section-label">Who we work with</p><h2 id="partners-title">Built for collaborative environmental work.</h2><div class="partner-row" role="list"><span role="listitem">Tribal governments and programs</span><span role="listitem">Federal and state agencies</span><span role="listitem">Universities and research teams</span><span role="listitem">Conservation and consulting partners</span></div></div></section>
+<section aria-labelledby="contact-title" class="contact section" id="contact"><div class="shell contact-grid">
+<div class="contact-intro"><p class="section-label light">Start a conversation</p><h2 id="contact-title">Have a project, proposal, or partnership in mind?</h2><p>Share the basic need, location, intended partners, timeline, and expected products. Epoch can help define a practical scope and determine the right role.</p><a class="contact-email" href="mailto:Chako@EpochEthnoEcology.com">Chako@EpochEthnoEcology.com</a></div>
+<form action="/success/" class="contact-form" data-netlify="true" method="POST" name="project-inquiry" netlify-honeypot="bot-field">
+<input name="form-name" type="hidden" value="project-inquiry"/><p class="hidden-field"><label>Do not fill this out: <input name="bot-field"/></label></p>
+<div class="field-pair"><label>Name<input autocomplete="name" name="name" required="" type="text"/></label><label>Email<input autocomplete="email" name="email" required="" type="email"/></label></div>
+<label>Organization<input autocomplete="organization" name="organization" type="text"/></label>
+<label>Project or partnership need<textarea name="message" required="" rows="5"></textarea></label>
+<button class="button button-form" type="submit">Send inquiry</button><p class="form-note">Prefer direct email? <a href="mailto:Chako@EpochEthnoEcology.com">Chako@EpochEthnoEcology.com</a></p>
+</form>
+</div></section>
+</main>
+  <SiteFooter />
+</BaseLayout>

@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import '../styles/pages/contact.css';
+---
+<BaseLayout title="Contact | Epoch EthnoEcology" description="Contact Epoch EthnoEcology about ecological, ethnobiological, wildlife management, research, or project-development work.">
+  <div id="top"></div>
+  <SiteHeader />
+  <main>
+<section aria-labelledby="contact-title" class="contact-hero">
+<div class="shell contact-hero-grid">
+<div>
+<p class="section-label">Contact</p>
+<h1 id="contact-title">Discuss a project.</h1>
+</div>
+<div class="contact-direct">
+<p>For project inquiries, partnerships, or subcontracting discussions:</p>
+<a class="contact-address" href="mailto:Chako@EpochEthnoEcology.com?subject=Epoch%20project%20inquiry">
+              Chako@EpochEthnoEcology.com
+            </a>
+</div>
+</div>
+</section>
+<section aria-labelledby="contact-details-title" class="contact-details section">
+<div class="shell contact-detail-grid">
+<article>
+<p class="section-label">Useful context</p>
+<h2 id="contact-details-title">A short project description is enough to begin.</h2>
+<p>Include the project need, location, intended partners, approximate timeline, and expected products when known. Early-stage ideas are also welcome.</p>
+</article>
+<article>
+<p class="section-label">Meeting availability</p>
+<h2>Regional and remote meetings.</h2>
+<p>Epoch can meet in person to discuss project ideas in the Southwest and Oklahoma. Remote meetings are available for work elsewhere.</p>
+</article>
+</div>
+</section>
+</main>
+  <SiteFooter />
+</BaseLayout>
