@@ -1,0 +1,181 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import '../styles/pages/index.css';
+---
+<BaseLayout title="Epoch EthnoEcology | Indigenous Knowledge and Ecological Science" description="Epoch EthnoEcology provides Indigenous Knowledge research, ecological modeling, wildlife management, and technical project development.">
+  <div id="top"></div>
+  <SiteHeader />
+  <main>
+<section aria-labelledby="hero-title" class="hero">
+<img alt="Forested river and waterfall" class="hero-image" decoding="async" height="941" loading="eager" src="/images/hero-waterfall.webp" width="1672"/>
+<div class="hero-overlay"></div>
+<div class="hero-content shell">
+<p class="eyebrow hero-eyebrow">Applied ecology, ethnobiology, indigenous knowledge</p>
+<h1 id="hero-title">Practical ecological science grounded in place and relationships.</h1>
+<p class="hero-lede">Epoch EthnoEcology supports tribes, agencies, researchers, and conservation partners through Indigenous Knowledge research, ecological modeling, wildlife management, and technical project development.</p>
+<div class="hero-actions"><a class="button button-primary" href="/contact/">Discuss a project</a><a class="text-link light-link" href="/services/">Explore services <span aria-hidden="true">↓</span></a></div>
+</div>
+</section>
+<section aria-labelledby="intro-title" class="intro section shell" id="about">
+<p class="section-label">What we do</p>
+<div class="intro-grid">
+<h2 id="intro-title">Research and technical capacity across knowledge systems.</h2>
+<div class="intro-copy"><p>Epoch EthnoEcology is a Mvskoke-owned consulting and research firm working at the intersection of ecological science, ethnobiology, and wildlife management.</p><p>We develop rigorous, practical work for projects that require scientific analysis, cultural and historical understanding, or coordination across tribal, academic, agency, and conservation settings.</p></div>
+</div>
+</section>
+<section aria-labelledby="services-title" class="services section" id="services"><div class="shell">
+<div class="section-heading"><div><p class="section-label">Core services</p><h2 id="services-title">Focused expertise, integrated when the project requires it.</h2></div><p>Services can be structured as stand-alone technical scopes, grant-funded partnerships, subcontracts, or coordinated multidisciplinary projects.</p></div>
+<div class="service-grid">
+<article class="service-card service-card--image">
+<img alt="" aria-hidden="true" class="service-card-image service-card-image--01" decoding="async" loading="lazy" src="/images/service-01-ik.webp"/>
+<div class="service-card-content"><h3>Indigenous Knowledge &amp; Ethnobiology</h3><p>Community-engaged research, ethnographic indigenous-language interviews, historical synthesis, and culturally responsible documentation of relationships among people, species, and places.</p></div>
+</article>
+<article class="service-card service-card--image">
+<img alt="" aria-hidden="true" class="service-card-image service-card-image--02" decoding="async" loading="lazy" src="/images/service-02-modeling.webp"/>
+<div class="service-card-content"><h3>Ecological Modeling &amp; Spatial Analysis</h3><p>Species distribution modeling, habitat and recovery analysis, GIS, rangeland state and transition simulation modeling, and spatial data synthesis.</p></div>
+</article>
+<article class="service-card service-card--image">
+<img alt="" aria-hidden="true" class="service-card-image service-card-image--03" decoding="async" loading="lazy" src="/images/service-03-wildlife.webp"/>
+<div class="service-card-content"><h3>Wildlife &amp; Natural Resource Management</h3><p>Game and sensitive-species research, conservation planning, biological review, structured decision making, scenario planning, and technical assistance for tribal and public-resource programs.</p></div>
+</article>
+<article class="service-card service-card--image">
+<img alt="" aria-hidden="true" class="service-card-image service-card-image--04" decoding="async" loading="lazy" src="/images/service-04-project-development.webp"/>
+<div class="service-card-content"><h3>Research, Reporting &amp; Project Development</h3><p>Grant and proposal development, study design, technical reports, scientific manuscripts, partnership coordination, and deliverable-focused project management.</p></div>
+</article>
+</div>
+</div></section>
+<section aria-labelledby="approach-title" class="approach section" id="approach"><div class="shell approach-grid">
+<div class="approach-heading"><p class="section-label light">Our approach</p><h2 id="approach-title">Scientific rigor without separating ecology from people and place.</h2></div>
+<div class="approach-points"><article><h3>Knowledge is contextual</h3><p>We design methods around the communities, species, landscapes, histories, and decisions that give information meaning.</p></article><article><h3>Methods must match the question</h3><p>Qualitative inquiry, spatial modeling, archival research, field biology, and management analysis are used selectively, not as a generic package.</p></article><article><h3>Products must be usable</h3><p>Work is developed for clear decisions and deliverables: reports, maps, models, proposals, manuscripts, management recommendations, and partnership strategies.</p></article></div>
+</div></section>
+<section aria-labelledby="partners-title" class="partners section"><div class="shell"><p class="section-label">Who we work with</p><h2 id="partners-title">Built for collaborative environmental work.</h2><div class="partner-row" role="list"><span role="listitem">Tribal governments and programs</span><span role="listitem">Federal and state agencies</span><span role="listitem">Universities and research teams</span><span role="listitem">Conservation and consulting partners</span></div></div></section>
+<section aria-labelledby="contact-title" class="contact section" id="contact"><div class="shell contact-grid">
+<div class="contact-intro"><p class="section-label light">Start a conversation</p><h2 id="contact-title">Have a project, proposal, or partnership in mind?</h2><p>Share the basic need, location, intended partners, timeline, and expected products. Epoch can help define a practical scope and determine the right role.</p><a class="contact-email" href="mailto:Chako@EpochEthnoEcology.com">Chako@EpochEthnoEcology.com</a></div>
+<form action="/success/" class="contact-form" data-netlify="true" method="POST" name="project-inquiry" netlify-honeypot="bot-field">
+<input name="form-name" type="hidden" value="project-inquiry"/><p class="hidden-field"><label>Do not fill this out: <input name="bot-field"/></label></p>
+<div class="field-pair"><label>Name<input autocomplete="name" name="name" required="" type="text"/></label><label>Email<input autocomplete="email" name="email" required="" type="email"/></label></div>
+<label>Organization<input autocomplete="organization" name="organization" type="text"/></label>
+<label>Project or partnership need<textarea name="message" required="" rows="5"></textarea></label>
+<button class="button button-form" type="submit">Send inquiry</button><p class="form-note">Prefer direct email? <a href="mailto:Chako@EpochEthnoEcology.com">Chako@EpochEthnoEcology.com</a></p>
+</form>
+</div></section>
+</main>
+  <SiteFooter />
+</BaseLayout>
+
+<style>
+  /* Homepage service-card image treatments. Kept here so this page update
+     does not require changing the shared page stylesheet. */
+  .service-card.service-card--image {
+    position: relative;
+    min-height: 360px;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+    isolation: isolate;
+    color: var(--white);
+    background: var(--forest);
+  }
+
+  .service-card.service-card--image:hover {
+    background: var(--forest);
+  }
+
+  .service-card.service-card--image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+      linear-gradient(180deg, rgba(29, 41, 31, 0.18) 0%, rgba(20, 29, 22, 0.58) 58%, rgba(15, 23, 17, 0.9) 100%),
+      linear-gradient(90deg, rgba(119, 62, 49, 0.1), rgba(29, 41, 31, 0.16));
+  }
+
+  .service-card-image {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    opacity: 0.55;
+    filter: saturate(0.82) contrast(0.96);
+    transform: scale(1.01);
+  }
+
+  .service-card-image--01 { object-position: center 52%; }
+  .service-card-image--02 { object-position: center 50%; }
+  .service-card-image--03 { object-position: center 50%; }
+  .service-card-image--04 { object-position: center 48%; }
+
+  .service-card-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+  }
+
+  .service-card.service-card--image h3 {
+    max-width: 430px;
+    color: var(--white);
+    text-shadow: 0 1px 12px rgba(0, 0, 0, 0.22);
+  }
+
+  .service-card.service-card--image p {
+    color: rgba(255, 253, 248, 0.9);
+    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.18);
+  }
+
+  /* Give partner types a little more visual weight and separation
+     from the surrounding warm-paper section. */
+  .partners .partner-row {
+    gap: 0.8rem;
+    border-top: 0;
+  }
+
+  .partners .partner-row span,
+  .partners .partner-row span:not(:first-child) {
+    min-height: 92px;
+    display: flex;
+    align-items: center;
+    padding: 1.35rem;
+    border: 1px solid rgba(27, 26, 22, 0.15);
+    background: rgba(255, 253, 248, 0.46);
+    font-size: clamp(1.03rem, 1.2vw, 1.12rem);
+    font-weight: 700;
+    line-height: 1.35;
+  }
+
+  .partners .partner-row span:last-child {
+    border-right: 1px solid rgba(27, 26, 22, 0.15);
+  }
+
+  @media (max-width: 900px) {
+    .partners .partner-row span,
+    .partners .partner-row span:not(:first-child) {
+      min-height: 100px;
+      padding: 1.2rem;
+      border: 1px solid rgba(27, 26, 22, 0.15);
+    }
+  }
+
+  @media (max-width: 620px) {
+    .service-card.service-card--image {
+      min-height: 320px;
+    }
+
+    .partners .partner-row {
+      gap: 0.65rem;
+    }
+
+    .partners .partner-row span,
+    .partners .partner-row span:not(:first-child) {
+      min-height: 0;
+      padding: 1.1rem 1.15rem;
+      border: 1px solid rgba(27, 26, 22, 0.15);
+    }
+  }
+</style>
+
