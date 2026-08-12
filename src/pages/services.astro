@@ -4,6 +4,27 @@ import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import '../styles/pages/services.css';
 ---
+
+<style>
+  /* Match the homepage “Who we work with” card treatment. */
+  .ways .ways-grid {
+    gap: 0.8rem;
+    border-top: 0;
+    border-left: 0;
+  }
+
+  .ways .ways-grid article {
+    border: 1px solid rgba(27, 26, 22, 0.15);
+    background: rgba(255, 253, 248, 0.46);
+  }
+
+  @media (max-width: 620px) {
+    .ways .ways-grid {
+      gap: 0.65rem;
+    }
+  }
+</style>
+
 <BaseLayout title="Services | Epoch EthnoEcology" description="Ethnobiology, ecological modeling, wildlife and natural resource management, research, reporting, and project-development services.">
   <div id="top"></div>
   <SiteHeader />
