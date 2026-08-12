@@ -32,13 +32,16 @@ import '../styles/pages/approach.css';
 </section>
 <section aria-labelledby="ik-context-title" class="ik-context section">
 <div class="shell ik-grid">
-<div><p class="section-label">Programmatic integration</p><h2 id="ik-context-title">A strong project still depends on the system around it.</h2></div>
-<div class="ik-copy"><p>Indigenous Knowledge can be authentically documented and still remain isolated from decisions or management. Programmatic integration requires authority, cultural capacity, funding, stakeholder support, management institutions, and leadership.</p><figure class="ik-model-figure"><a href="https://doi.org/10.1002/wsb.1467" rel="noopener noreferrer" target="_blank"><img alt="Conceptual Indigenous Knowledge Support Model showing sovereignty as the foundation and cultural resources, funding, stakeholders, management institutions, and leadership as supports for programmatic integration." decoding="async" height="2009" loading="lazy" src="/images/ik-support-model.webp" width="2012"/></a><figcaption>Conceptual image from Ciocco, Tangen, and Smith (2023), <em>Actualizing Indigenous Knowledge in tribal wildlife management: basic preconditions</em>, <em>Wildlife Society Bulletin</em> 47:e1467. <a href="https://doi.org/10.1002/wsb.1467" rel="noopener noreferrer" target="_blank">View article</a>.</figcaption></figure></div>
+<div class="ik-intro"><p class="section-label">Programmatic integration</p><h2 id="ik-context-title">A strong project still depends on the system around it.</h2><p>Indigenous Knowledge can be authentically documented and still remain isolated from decisions or management. Programmatic integration requires authority, cultural capacity, funding, stakeholder support, management institutions, and leadership.</p></div>
+<div class="ik-visual"><figure class="ik-model-figure"><a href="https://doi.org/10.1002/wsb.1467" rel="noopener noreferrer" target="_blank"><img alt="Conceptual Indigenous Knowledge Support Model showing sovereignty as the foundation and cultural resources, funding, stakeholders, management institutions, and leadership as supports for programmatic integration." decoding="async" height="2009" loading="lazy" src="/images/ik-support-model.webp" width="2012"/></a><figcaption>Conceptual image from Ciocco, Tangen, and Smith (2023), <em>Actualizing Indigenous Knowledge in tribal wildlife management: basic preconditions</em>, <em>Wildlife Society Bulletin</em> 47:e1467. <a href="https://doi.org/10.1002/wsb.1467" rel="noopener noreferrer" target="_blank">View article</a>.</figcaption></figure></div>
 </div>
 </section>
 <section aria-labelledby="process-title" class="process section">
 <div class="shell">
+<div class="process-overview">
 <div class="process-head"><p class="section-label">Connected project cycle</p><h2 id="process-title">From living knowledge to decision, action, and learning.</h2></div>
+<figure class="cycle-figure"><img alt="Adaptive management cycle connecting decision-making, management actions, monitoring, and scientific analysis." decoding="async" height="1024" loading="lazy" src="/images/adaptive-management-cycle.png" width="1024"/></figure>
+</div>
 <div class="process-list">
 <article><p class="step-label">Ground</p><h3>Community goals and protocols</h3><p>Establish who directs the work, what knowledge may be shared, what decisions matter, and how information will be governed.</p></article>
 <article><p class="step-label">Document</p><h3>Knowledge and evidence</h3><p>Conduct interviews, language and archival research, field study, and other data collection appropriate to the scope.</p></article>
@@ -53,4 +56,108 @@ import '../styles/pages/approach.css';
 </div></section>
 </main>
   <SiteFooter />
+<style>
+  /* Subtle card separation, consistent with the homepage treatment. */
+  .principles .principles-grid {
+    gap: 0.8rem;
+    border-top: 0;
+    border-left: 0;
+  }
+
+  .principles .principles-grid article {
+    border: 1px solid rgba(27, 26, 22, 0.15);
+    background: rgba(229, 220, 203, 0.34);
+  }
+
+  /* Keep the programmatic-integration explanation with its heading. */
+  .ik-intro > p:last-child {
+    max-width: 760px;
+    margin: 1.6rem 0 0;
+    color: var(--muted);
+  }
+
+  .ik-visual {
+    display: flex;
+    justify-content: flex-start;
+  }
+
+  .ik-visual .ik-model-figure {
+    width: min(100%, 430px);
+    margin: 0;
+  }
+
+  /* Place the adaptive-management figure beside the cycle heading. */
+  .process-overview {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(240px, 340px);
+    gap: clamp(2.5rem, 7vw, 7rem);
+    align-items: center;
+    margin-bottom: clamp(3rem, 6vw, 5rem);
+  }
+
+  .process .process-head {
+    margin-bottom: 0;
+  }
+
+  .cycle-figure {
+    width: 100%;
+    max-width: 340px;
+    margin: 0;
+    justify-self: end;
+  }
+
+  .cycle-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  /* Give the four project-cycle stages distinct cards below the overview. */
+  .process .process-list {
+    gap: 0.8rem;
+    border-top: 0;
+  }
+
+  .process .process-list article,
+  .process .process-list article:not(:first-child),
+  .process .process-list article:nth-child(3) {
+    padding: clamp(1.6rem, 2.4vw, 2.2rem);
+    border: 1px solid rgba(27, 26, 22, 0.15);
+    background: rgba(229, 220, 203, 0.34);
+  }
+
+  @media (max-width: 900px) {
+    .process-overview {
+      grid-template-columns: minmax(0, 1fr) minmax(220px, 300px);
+      gap: 2.5rem;
+    }
+
+    .cycle-figure {
+      max-width: 300px;
+    }
+  }
+
+  @media (max-width: 650px) {
+    .principles .principles-grid,
+    .process .process-list {
+      gap: 0.65rem;
+    }
+
+    .process-overview {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    .cycle-figure {
+      width: min(78%, 300px);
+      justify-self: start;
+    }
+
+    .process .process-list article,
+    .process .process-list article:not(:first-child),
+    .process .process-list article:nth-child(3) {
+      padding: 1.5rem;
+    }
+  }
+</style>
 </BaseLayout>
