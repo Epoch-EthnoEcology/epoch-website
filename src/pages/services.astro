@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
+import ProjectSupport from '../components/ProjectSupport.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import '../styles/pages/services.css';
 ---
@@ -33,20 +34,14 @@ import '../styles/pages/services.css';
 <div class="page-hero-copy shell">
 <p class="eyebrow hero-eyebrow">Services</p>
 <h1 id="services-page-title">Integrated ecological and cultural research for practical decisions.</h1>
-<p>Epoch provides technical services for tribal governments, agencies, wildlife programs, universities, conservation organizations, and consulting partners.</p>
+<p>Epoch provides technical services for Tribal governments, agencies, wildlife programs, universities, conservation organizations, and consulting partners.</p>
 </div>
 <div aria-hidden="true" class="page-hero-image"><img alt="Field photo of a salamander held in hand above a wet meadow" decoding="async" height="2048" loading="eager" src="/images/services-field-hero.webp" width="1536"/></div>
 </section>
-<section aria-labelledby="service-intro-title" class="service-intro section shell">
-<p class="section-label">Core capabilities</p>
-<div class="intro-grid">
-<h2 id="service-intro-title">Methods are selected around the question.</h2>
-<div class="intro-copy"><p>Some projects require a single technical product. Others require community engagement, historical synthesis, ecological modeling, management analysis, and reporting to be designed together from the outset.</p><p>Epoch defines scopes around the decision, audience, available knowledge, ethical requirements, and products the client will actually use.</p></div>
-</div>
-</section>
 <section aria-label="Detailed services" class="service-detail-list">
 <article class="service-detail" id="service-01"><div class="shell service-detail-grid">
-<div class="service-detail-heading"><p class="section-label">Indigenous Knowledge &amp; Ethnobiology</p><h2>Community-grounded research on relationships among people, species, and place.</h2><p class="service-detail-summary">Epoch designs and carries out ethnobiological and Indigenous Knowledge research that is methodologically rigorous, culturally grounded, and useful to communities and natural-resource programs.</p></div>
+<div class="service-detail-heading"><p class="section-label">Indigenous Knowledge</p><h2>Ethnoecology research engaging relationships between people, species, and place.</h2><p class="service-detail-summary">Epoch designs and carries out <strong>ethnoecological</strong> research that prioritizes community ownership, methodological rigor, and on-the-ground ecological impact. This work draws on the fields of <strong>ethnobiology</strong>, <strong>ecology</strong>, Indigenous Knowledge (<strong>IK</strong>), and traditional ecological knowledge (<strong>TEK</strong>).</p>
+<p class="service-detail-summary governance"><strong>Data sovereignty.</strong> Before research begins, we work with Tribal partners and knowledge holders to agree on who owns the data, where they are stored, and who may access, review, reuse, or share them. We document these decisions in consent forms and project agreements.</p></div>
 <div class="service-detail-body"><h3>Representative capabilities</h3><ul><li>Community-engaged ethnographic research design</li><li>Traditional-language interviews, oral history, and species knowledge</li><li>Historical ecological baselines and cultural-range evidence</li><li>Transcription, translation, and archival research coordination</li><li>Proto-ethnographic and historical literature synthesis</li><li>Research protocols, consent processes, and culturally appropriate products</li></ul><div class="deliverables"><p class="deliverables-label">Potential products</p><p>Interview and research protocols, coded qualitative datasets, historical syntheses, species accounts, reports, manuscripts, educational materials, and management recommendations.</p></div></div>
 </div></article>
 <article class="service-detail alternate" id="service-02"><div class="shell service-detail-grid">
@@ -63,7 +58,7 @@ import '../styles/pages/services.css';
 </div></article>
 </section>
 <section aria-labelledby="ways-title" class="ways section"><div class="shell">
-<div class="section-heading ways-heading"><div><p class="section-label">Ways to work with Epoch</p><h2 id="ways-title">A project structure that fits the funding and partnership.</h2></div><p>Work is generally organized around a defined scope, schedule, budget, and set of usable deliverables.</p></div>
+<div class="section-heading ways-heading"><div><p class="section-label">Ways to work with Epoch</p><h2 id="ways-title">A project structure that fits the funding and partnership.</h2></div></div>
 <div class="ways-grid">
 <article><h3>Direct service agreements</h3><p>Organizations may contract Epoch using operating, program, 638, mitigation, or other available funds for a defined project or ongoing technical assistance.</p></article>
 <article><h3>Grant-funded projects</h3><p>A Tribe, university, agency, or nonprofit may contract Epoch to complete a defined project component through a fixed-price, deliverable-based agreement.</p></article>
@@ -71,10 +66,7 @@ import '../styles/pages/services.css';
 <article><h3>Prime and subcontracting roles</h3><p>Epoch may serve as a specialized subcontractor within a larger effort or lead a defined project and coordinate additional technical specialists.</p></article>
 </div>
 </div></section>
-<section aria-labelledby="service-cta-title" class="page-cta section"><div class="shell page-cta-grid">
-<div><p class="section-label light">Discuss a scope</p><h2 id="service-cta-title">Start with the management need, research question, or funding opportunity.</h2></div>
-<div><p>Share the basic need, location, intended partners, timeline, and expected products. Epoch can help define a focused role and practical path forward.</p><a class="button button-primary" href="mailto:Chako@EpochEthnoEcology.com">Chako@EpochEthnoEcology.com</a></div>
-</div></section>
+<ProjectSupport />
 </main>
   <SiteFooter />
 </BaseLayout>

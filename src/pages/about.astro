@@ -1,55 +1,61 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
+import ProjectSupport from '../components/ProjectSupport.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import '../styles/pages/about.css';
 ---
 <BaseLayout title="About | Epoch EthnoEcology" description="About Epoch EthnoEcology, a new ecological and ethnobiological consultancy based in Navajo Nation and Gallup, New Mexico.">
   <div id="top"></div>
   <SiteHeader />
-  <main><section aria-labelledby="about-title" class="about-hero">
-<div class="shell about-hero-grid">
-<div>
-<p class="section-label">About Epoch</p>
-<h1 id="about-title">Our niche.</h1>
-</div>
-<div class="about-hero-copy"><p>Epoch EthnoEcology is a new independent consultancy based in Navajo Nation / Gallup, New Mexico.</p><p>Our niche is linking ethnobiology, ecological analysis, and management design, especially where historical baselines are incomplete, Indigenous values are underused, or partners need a clearer path from knowledge to action.</p></div>
-</div>
-</section><section aria-labelledby="principles-title" class="about-principles section">
-<div class="shell">
-<div class="section-heading compact-heading">
-<div>
-<p class="section-label">Our vision</p>
-<h2 id="principles-title">Contemporary ecosystem management is narrow.</h2>
-</div>
-<div class="vision-copy"><p>We believe ecological management should draw from broader baselines, coevolved Indigenous value systems, and a wider range of defensible management priorities and actions. Rigorous science can help evaluate those pathways without treating mainstream assumptions as the only starting point.</p></div></div>
-<div class="about-card-grid">
-<article class="about-card">
-<h3>Broader ecological baselines and rewilding potential</h3>
-<p>Species distributions, especially historical distributions, are often poorly documented. Indigenous Knowledge, oral histories, place names, archival records, and ecological models can reduce those gaps and widen the range of defensible restoration, recovery, and rewilding options.</p>
-</article>
-<article class="about-card">
-<h3>Cultural values drive management</h3>
-<p>Management is never value-neutral. Mainstream management reflects one cultural system; Tribal systems carry values shaped through long relationships with place. Paired with rigorous science, those values can open different choices for resisting, accepting, or directing ecological change and for shaping social-ecological futures.</p>
-</article>
-<article class="about-card">
-<h3>Cultural agency and Tribal management capacity</h3>
-<p>Tribal programs often work with limited staff and funding inside institutions organized around mainstream management norms. Epoch seeks to add technical capacity so community knowledge and values can shape priorities, methods, and action rather than being appended to approaches selected in advance.</p>
-</article>
-<article class="about-card">
-<h3>Support biocultural outcomes</h3>
-<p>Ecological work can also strengthen language, foodways, harvesting practices, education, stewardship, and relationships with culturally important species and places. These outcomes should be built into projects when communities want them and the scope supports them.</p>
-</article>
-</div>
-</div>
-</section><section aria-labelledby="about-cta-title" class="about-cta section">
-<div class="shell about-cta-grid">
-<div>
-<p class="section-label">Discuss a project</p>
-<h2 id="about-cta-title">Have a project in mind?</h2>
-</div>
-<div><p>Contact Epoch to discuss the need and a practical role.</p><a class="button button-primary" href="mailto:Chako@EpochEthnoEcology.com">Contact Epoch</a></div>
-</div>
-</section></main>
+  <main>
+    <section aria-labelledby="about-title" class="about-principles section">
+      <div class="shell">
+        <p class="section-label">The Potential</p>
+        <h1 id="about-title">Indigenous Knowledge offers empirical insights and deep environmental relationships.</h1>
+        <div class="about-card-grid">
+          <article class="about-card">
+            <h2>Broader ecological baselines</h2>
+            <p>Traditional languages, oral histories, and ecological knowledge can reveal historical species distributions, ecological dynamics, and environmental conditions poorly documented in conventional scientific records.</p>
+          </article>
+          <article class="about-card">
+            <h2>Coevolved cultural practices and values</h2>
+            <p>Indigenous practices and values reflect the long-term coevolution of Indigenous cultures and their ecosystems. These can challenge mainstream norms and offer alternative ways of understanding and managing ecosystems.</p>
+          </article>
+          <article class="about-card">
+            <h2>Expanded management possibilities</h2>
+            <p>Indigenous Knowledge can reveal overlooked opportunities for restoration, species recovery, and <strong>rewilding</strong>, expanding the range of management actions considered scientifically and culturally appropriate.</p>
+          </article>
+          <article class="about-card">
+            <h2>Tribal sovereignty</h2>
+            <p>Tribal sovereignty provides the authority to pursue distinct management objectives that sustain both biodiversity and cultural continuity.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section aria-labelledby="challenge-title" class="about-hero section">
+      <div class="shell about-hero-grid">
+        <div>
+          <p class="section-label">The Challenge</p>
+          <h2 id="challenge-title">Realizing that potential requires dedicated expertise and institutional capacity.</h2>
+        </div>
+        <div class="about-hero-copy">
+          <p>Despite widespread &lsquo;buzzwords&rsquo; to integrate Indigenous Knowledge, land management agencies, scientific institutions, and Tribes often lack dedicated expertise. Consequently, <strong>&ldquo;Native&rdquo;</strong> or <strong>&ldquo;Indigenous&rdquo;</strong> identity can serve as a promotional label while actual traditional knowledge holders, languages, and ecological knowledge remains disconnected from environmental management and under-explored in environmental sciences.</p>
+        </div>
+      </div>
+    </section>
+    <section aria-labelledby="vision-title" class="section">
+      <div class="shell about-hero-grid">
+        <div>
+          <p class="section-label">Our Vision</p>
+          <h2 id="vision-title">Epoch was established to bridge this gap.</h2>
+        </div>
+        <div class="about-hero-copy">
+          <p>We envision environmental management in which Tribal authority, traditional knowledge, ecological science, are brought together to advance sustained biocultural conservation. Epoch provides the technical expertise to embed these relationships across institutions and throughout the adaptive management cycle.</p>
+        </div>
+      </div>
+    </section>
+    <ProjectSupport />
+  </main>
   <SiteFooter />
 </BaseLayout>

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
+import ProjectSupport from '../components/ProjectSupport.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import '../styles/pages/experience.css';
 ---
@@ -10,31 +11,19 @@ import '../styles/pages/experience.css';
   <main>
 <section aria-labelledby="experience-page-title" class="experience-hero">
 <div class="experience-hero-copy">
-<p class="eyebrow hero-eyebrow">Experience</p>
-<h1 id="experience-page-title">A new company grounded in prior work.</h1>
-<p>Epoch EthnoEcology was established in 2026. The company is new; the experience behind it comes from the founder’s prior and ongoing work with Tribal governments, federal programs, universities, and conservation organizations.</p>
-</div>
-<aside aria-label="Company establishment information" class="experience-mark">
-<p class="mark-label">Established</p>
-<p class="mark-year">2026</p>
-<div aria-hidden="true" class="mark-rule"></div>
-<p class="mark-note">Independent ecological and ethnobiological consulting based in Navajo Nation / Gallup, New Mexico.</p>
-</aside>
-</section>
-<section aria-labelledby="foundation-title" class="foundation section">
-<div class="shell foundation-grid">
-<div>
-<p class="section-label">Experience behind Epoch</p>
-<h2 id="foundation-title">A practical foundation across research, modeling, and management.</h2>
+<p class="eyebrow hero-eyebrow">Experience behind Epoch</p>
+<h1 id="experience-page-title">A practical foundation across research, modeling, and management.</h1>
 <div class="foundation-copy">
 <p>Tony W. Ciocco is a Mvskoke ecologist and ethnobiologist with graduate training in natural resources and wildlife management. His experience spans Indigenous Knowledge research, ecological modeling, Tribal wildlife management, biological compliance, conservation planning, and field implementation.</p>
 <p>He is a Mvskoke language speaker and cultural practitioner, is an in-law on the Navajo Nation, and has worked in Tribal, federal, academic, and nonprofit conservation settings. Epoch draws on that background while remaining clear about the distinction between the founder’s prior work and the company’s own developing project record.</p>
 </div>
 </div>
-<aside class="foundation-note">
-<p>The purpose of this page is not to reproduce a full résumé. It provides a concise view of the experience most relevant to Epoch’s services.</p>
+<aside aria-label="Company focus" class="experience-mark">
+<p class="mark-label">Our Focus</p>
+<p class="mark-focus">Biocultural Conservation</p>
+<div aria-hidden="true" class="mark-rule"></div>
+<p class="mark-note">Independent ethnoecology consulting LLC, established in 2026 and based in Navajo Nation / Gallup, New Mexico.</p>
 </aside>
-</div>
 </section>
 <section aria-labelledby="work-title" class="work-section section">
 <div class="shell">
@@ -49,26 +38,39 @@ import '../styles/pages/experience.css';
 </div>
 </section>
 <section aria-labelledby="publications-title" class="publications section">
-<div class="shell publications-grid">
+<div class="shell">
 <div>
 <p class="section-label">Selected research</p>
-<h2 id="publications-title">A sample of relevant publications and research products.</h2>
+<h2 id="publications-title">Scientific publications authored or coauthored by Tony W. Ciocco.</h2>
+
 </div>
-<div class="publication-list"><a class="publication-item" href="https://doi.org/10.1002/wsb.1467" rel="noopener" target="_blank"><h3>Actualizing Indigenous Knowledge in tribal wildlife management: basic preconditions</h3><p>Wildlife Society Bulletin · 2023</p></a><a class="publication-item" href="https://doi.org/10.3389/fclim.2024.1393354" rel="noopener" target="_blank"><h3>Indigenous Knowledge in Climate Adaptation Planning: reflections from initial efforts</h3><p>Frontiers in Climate · 2024</p></a><a class="publication-item" href="https://ir.library.oregonstate.edu/concern/graduate_projects/b8515w721" rel="noopener" target="_blank"><h3>A Prototype of Structured Decision Making with Ecological Modeling for Tribal Agricultural Resource Management Plans</h3><p>Oregon State University master’s research project · 2022</p></a><a class="publication-item" href="https://doi.org/10.1016/j.jenvman.2025.126419" rel="noopener" target="_blank"><h3>RAD switch points and triggers for adaptation planning</h3><p>Journal of Environmental Management · 2025</p></a><a class="publication-item" href="https://doi.org/10.1002/ecs2.70278" rel="noopener" target="_blank"><h3>Ecological Scenarios: Embracing Ecological Uncertainty in an Era of Global Change</h3><p>Ecosphere · 2025</p></a></div>
+<div class="publication-list">
+  <article class="publication-row">
+    <a class="publication-item publication-with-page" href="https://doi.org/10.1007/s10745-026-00805-y" rel="noopener" target="_blank"><img class="publication-page" src="/images/ik-rad-first-page.webp" alt="" width="300" height="399" loading="lazy" /><h3>How Indigenous Socio-Cultural Systems Resist, Accept, or Direct Ecological Transformation: A Research Agenda</h3><p>Human Ecology · 2026</p></a>
+    <figure class="publication-figure"><a href="https://doi.org/10.1007/s10745-026-00805-y" rel="noopener noreferrer" target="_blank"><img alt="The IK&ndash;RAD framework links responses to ecological transformation in coevolved and novel social-ecological systems." decoding="async" height="766" loading="lazy" src="/images/ik-rad-fig1.webp" width="1512"/></a><figcaption>Ciocco et al. (2026), Fig. 1</figcaption></figure>
+  </article>
+  <article class="publication-row">
+    <a class="publication-item publication-with-page" href="https://doi.org/10.1002/wsb.1467" rel="noopener" target="_blank"><img class="publication-page" src="/images/wildlife-first-page.webp" alt="" width="300" height="432" loading="lazy" /><h3>Actualizing Indigenous Knowledge in Tribal wildlife management: basic preconditions</h3><p>Wildlife Society Bulletin · 2023</p></a>
+    <figure class="publication-figure"><a href="https://doi.org/10.1002/wsb.1467" rel="noopener noreferrer" target="_blank"><img alt="Sovereignty forms the foundation of a stool. The three legs represent cultural resources, the North American Model, and stakeholders. Funding connects the legs, and leadership forms the seat." decoding="async" height="2009" loading="lazy" src="/images/ik-support-model.webp" width="2012"/></a><figcaption>Ciocco, Tangen, and Smith (2023)</figcaption></figure>
+  </article>
+  <article class="publication-row">
+    <a class="publication-item publication-with-page" href="https://doi.org/10.3389/fclim.2024.1393354" rel="noopener" target="_blank"><img class="publication-page" src="/images/climate-first-page.webp" alt="" width="300" height="425" loading="lazy" /><h3>Indigenous Knowledge in Climate Adaptation Planning: reflections from initial efforts</h3><p>Frontiers in Climate · 2024</p></a>
+    <figure class="publication-figure"><a href="https://doi.org/10.3389/fclim.2024.1393354" rel="noopener noreferrer" target="_blank"><img alt="The Ute Mountain Ute climate project connects team members and their roles to four stages of climate adaptation planning." decoding="async" height="866" loading="lazy" src="/images/climate-fig1.webp" width="1440"/></a><figcaption>Ciocco et al. (2024), Fig. 1</figcaption></figure>
+  </article>
+  <article class="publication-row">
+    <a class="publication-item publication-with-page" href="https://ir.library.oregonstate.edu/concern/graduate_projects/b8515w721" rel="noopener" target="_blank"><img class="publication-page" src="/images/osu-first-page.webp" alt="" width="300" height="388" loading="lazy" /><h3>A Prototype of Structured Decision Making with Ecological Modeling for Tribal Agricultural Resource Management Plans</h3><p>Oregon State University master’s research project · 2022</p></a>
+    <figure class="publication-figure"><a href="https://ir.library.oregonstate.edu/concern/graduate_projects/b8515w721" rel="noopener noreferrer" target="_blank"><img alt="State-and-transition model showing how fire, grazing, erosion, restoration and other processes connect woodland development stages, riparian areas and invaded lands." decoding="async" height="669" loading="lazy" src="/images/osu-stm.webp" width="1073"/></a><figcaption>Ciocco (2022)</figcaption></figure>
+  </article>
+  <article class="publication-row">
+    <a class="publication-item publication-with-page" href="https://doi.org/10.1016/j.jenvman.2025.126419" rel="noopener" target="_blank"><img class="publication-page" src="/images/rad-first-page.webp" alt="" width="300" height="400" loading="lazy" /><h3>RAD switch points and triggers for adaptation planning</h3><p>Journal of Environmental Management · 2025</p></a>
+  </article>
+  <article class="publication-row">
+    <a class="publication-item publication-with-page" href="https://doi.org/10.1002/ecs2.70278" rel="noopener" target="_blank"><img class="publication-page" src="/images/ecosphere-first-page.webp" alt="" width="300" height="395" loading="lazy" /><h3>Ecological Scenarios: Embracing Ecological Uncertainty in an Era of Global Change</h3><p>Ecosphere · 2025</p></a>
+  </article>
+</div>
 </div>
 </section>
-<section aria-labelledby="experience-cta-title" class="experience-cta section">
-<div class="shell experience-cta-grid">
-<div>
-<p class="section-label light">Discuss a project</p>
-<h2 id="experience-cta-title">Looking for experience that connects community knowledge, ecological analysis, and management?</h2>
-</div>
-<div>
-<p>Share the project need, partners, location, timeline, and intended products. Epoch can help define a practical role and scope.</p>
-<a class="button button-primary" href="mailto:Chako@EpochEthnoEcology.com">Contact Epoch</a>
-</div>
-</div>
-</section>
+<ProjectSupport />
 </main>
   <SiteFooter />
 </BaseLayout>

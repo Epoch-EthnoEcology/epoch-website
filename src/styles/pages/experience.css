@@ -835,7 +835,7 @@ h3 {
 .page-hero-copy {
   width: min(100% - 3rem, 770px);
   margin-right: 0;
-  padding: clamp(5rem, 9vw, 8rem) clamp(2rem, 6vw, 7rem) clamp(5rem, 9vw, 8rem) 0;
+  padding: clamp(2.5rem, 5vw, 4.5rem) clamp(2rem, 6vw, 7rem) clamp(2.5rem, 5vw, 4.5rem) 0;
   align-self: center;
 }
 
@@ -1385,7 +1385,6 @@ h3 {
 
 /* Experience page */
 .experience-hero {
-  min-height: 610px;
   display: grid;
   grid-template-columns: minmax(0, 1.08fr) minmax(360px, 0.72fr);
   color: var(--white);
@@ -1402,17 +1401,18 @@ h3 {
 .experience-hero h1 {
   max-width: 780px;
   margin-bottom: 1.6rem;
-  font-size: clamp(2.8rem, 5.2vw, 5.05rem);
+  font-size: clamp(2.1rem, 3.6vw, 3.6rem);
 }
 
-.experience-hero-copy > p:last-child {
+.foundation-copy {
   max-width: 720px;
   margin-bottom: 0;
   color: rgba(255, 253, 248, 0.8);
-  font-size: clamp(1.05rem, 1.35vw, 1.2rem);
+  font-size: 1.07rem;
 }
 
 .experience-mark {
+  container-type: inline-size;
   position: relative;
   min-height: 100%;
   display: grid;
@@ -1456,12 +1456,13 @@ h3 {
   text-transform: uppercase;
 }
 
-.mark-year {
+.mark-focus {
   margin-bottom: 1.6rem;
   font-family: var(--heading);
-  font-size: clamp(5.4rem, 10vw, 9rem);
-  line-height: 0.9;
-  letter-spacing: -0.06em;
+  font-size: min(15cqi, 3.75rem);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
 }
 
 .mark-rule {
@@ -1479,41 +1480,8 @@ h3 {
   line-height: 1.5;
 }
 
-.foundation {
-  border-bottom: 1px solid var(--line);
-}
-
-.foundation-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.08fr) minmax(300px, 0.62fr);
-  gap: clamp(3rem, 8vw, 8rem);
-  align-items: start;
-}
-
-.foundation h2 {
-  max-width: 780px;
-  margin-bottom: 1.7rem;
-}
-
-.foundation-copy {
-  max-width: 790px;
-  color: var(--muted);
-  font-size: 1.07rem;
-}
-
 .foundation-copy p:last-child {
   margin-bottom: 0;
-}
-
-.foundation-note {
-  padding: 1.8rem;
-  background: var(--paper-deep);
-  border-left: 3px solid var(--ochre);
-}
-
-.foundation-note p {
-  margin-bottom: 0;
-  color: #4f4b43;
 }
 
 .work-section {
@@ -1583,25 +1551,76 @@ h3 {
   background: var(--paper);
 }
 
-.publications-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 0.75fr) minmax(420px, 1fr);
-  gap: clamp(4rem, 10vw, 10rem);
-  align-items: start;
+.publications h2 {
+  margin-bottom: clamp(1.5rem, 3vw, 3rem);
+  text-wrap: balance;
 }
 
-.publications h2 {
-  max-width: 620px;
+.publications h2,
+.experience-cta h2 {
+  font-size: clamp(1.9rem, 3.25vw, 3.25rem);
 }
 
 .publication-list {
   border-top: 1px solid var(--line);
 }
 
-.publication-item {
-  display: block;
-  padding: 1.5rem 0;
+.publication-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(11rem, 23vw, 19rem);
+  gap: clamp(1.25rem, 2vw, 2rem);
+  align-items: center;
+  padding-block: 1.5rem;
   border-bottom: 1px solid var(--line);
+}
+
+.publication-figure {
+  margin: 0;
+  text-align: center;
+}
+
+.publication-figure img {
+  width: 100%;
+  height: auto;
+  max-height: 13rem;
+  object-fit: contain;
+}
+
+.publication-figure figcaption {
+  margin-top: .5rem;
+  color: var(--muted);
+  font-size: .8rem;
+}
+
+@media (max-width: 740px) {
+  .publication-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+}
+
+.publication-with-page {
+  display: grid;
+  grid-template-columns: clamp(6rem, 9vw, 7.5rem) minmax(0, 1fr);
+  gap: 0.45rem clamp(1rem, 3vw, 2.75rem);
+  align-items: center;
+}
+
+.publication-with-page .publication-page {
+  width: 100%;
+  height: auto;
+  grid-row: 1 / 3;
+  filter: drop-shadow(0 1px 2px rgba(27, 26, 22, 0.22));
+}
+
+.publication-with-page h3 {
+  align-self: end;
+  margin-bottom: 0;
+}
+
+.publication-with-page p {
+  align-self: start;
+  grid-column: 2;
 }
 
 .publication-item:hover h3,
@@ -1612,6 +1631,8 @@ h3 {
 }
 
 .publication-item h3 {
+  max-width: none;
+  text-wrap: pretty;
   margin-bottom: 0.45rem;
   font-family: var(--heading);
   font-size: clamp(1.25rem, 1.8vw, 1.65rem);
@@ -1647,9 +1668,7 @@ h3 {
 
 @media (max-width: 960px) {
   .experience-hero,
-  .foundation-grid,
   .work-head,
-  .publications-grid,
   .experience-cta-grid {
     grid-template-columns: 1fr;
   }

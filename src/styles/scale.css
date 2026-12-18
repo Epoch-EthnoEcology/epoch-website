@@ -1,0 +1,39 @@
+/* Shared scale for page titles and large section headings. */
+main {
+  --display-size: clamp(2.1rem, 3.6vw, 3.6rem);
+  --section-space: clamp(3rem, 5vw, 5rem);
+}
+
+main section h1[id],
+main section:not(.publications, .experience-cta) h2:not(.section-label, .about-card h2) {
+  font-size: var(--display-size);
+}
+
+main .section,
+main .about-hero,
+main .contact-hero,
+main .page-hero-copy,
+main .hero-content {
+  padding-block: var(--section-space);
+}
+
+main .section-heading,
+main .compact-heading {
+  margin-bottom: clamp(2rem, 3vw, 3rem);
+}
+
+main .hero {
+  min-height: clamp(30rem, 66vh, 40rem);
+}
+
+main .page-hero {
+  min-height: 0;
+}
+
+main .approach-figure {
+  min-height: 0;
+}
+
+main .approach-figure img {
+  max-height: 32rem;
+}

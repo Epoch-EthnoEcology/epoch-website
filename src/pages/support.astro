@@ -1,0 +1,70 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import '../styles/pages/contact.css';
+import '../styles/pages/support.css';
+
+const priorities = [
+  ['Operating expenses', 'Cover day-to-day costs such as insurance, accounting, and communications.'],
+  ['Equipment and infrastructure', 'Purchase field equipment, computing resources, and scientific software.'],
+  ['Partnership development', 'Meet with Tribal communities, researchers, and funding organizations to identify shared priorities.'],
+  ['Emerging research', 'Conduct preliminary studies and develop proposals for new conservation projects.'],
+];
+---
+<BaseLayout title="Support Our Work | Epoch EthnoEcology" description="Help Epoch EthnoEcology build an independent, Mvskoke-owned ecological research and consulting company.">
+  <div id="top"></div>
+  <SiteHeader />
+  <main>
+    <div class="support shell">
+      <section aria-labelledby="support-title">
+        <div class="support-heading">
+          <div>
+            <p class="section-label light">Epoch EthnoEcology</p>
+            <h1 id="support-title">Support our work</h1>
+          </div>
+          <div class="support-heart">
+            <img src="/images/woodland-heart.webp" alt="" width="420" height="420" />
+          </div>
+        </div>
+        <p>Epoch EthnoEcology is a newly established, Mvskoke-owned scientific consulting and research company. We bring Indigenous Knowledge, traditional languages, and ecological science together to help Tribes make natural resource management decisions.</p>
+        <p>Building an independent research company requires investment beyond what individual project contracts provide. Your contribution supports Epoch’s work as a whole.</p>
+        <button class="button button-primary" type="button" disabled aria-describedby="payment-status">Contribute to Epoch</button>
+        <p id="payment-status">Online contributions are not yet available.</p>
+        <p class="disclosure">Epoch EthnoEcology LLC is a for-profit company. Contributions are voluntary and are not tax-deductible as charitable donations.</p>
+      </section>
+      <section aria-labelledby="priorities-title">
+        <h2 class="section-label" id="priorities-title">What your contribution supports</h2>
+        <ul>
+          {priorities.map(([title, detail]) => (
+            <li><h3>{title}</h3><p>{detail}</p></li>
+          ))}
+        </ul>
+      </section>
+    </div>
+  </main>
+  <SiteFooter />
+</BaseLayout>
+
+<style>
+  main { background: linear-gradient(to right, var(--forest) 50%, var(--paper) 50%); }
+  .support { display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
+  section { padding-block: clamp(3rem, 5vw, 5rem); }
+  section:first-child { padding-right: clamp(2rem, 5vw, 5rem); color: var(--white); }
+  section:last-child { padding-left: clamp(2rem, 5vw, 5rem); }
+  section:first-child > p:not(.section-label) { color: #e0e4dc; }
+  .button:disabled { margin-top: .5rem; cursor: not-allowed; background: #e3c889; }
+  #payment-status { margin: .6rem 0 1.4rem; font-size: .88rem; }
+  .disclosure { border-top: 1px solid #ffffff40; padding-top: 1rem; font-size: .86rem; margin: 0; }
+  h2.section-label { font-family: var(--body); line-height: 1.5; }
+  ul { padding: 0; margin: 0; list-style: none; border-bottom: 1px solid var(--line); }
+  li { padding-block: 1.4rem; border-top: 1px solid var(--line); }
+  h3 { font: 400 clamp(1.45rem, 2vw, 1.9rem)/1.2 var(--heading); color: var(--forest); margin-bottom: .45rem; }
+  li p { margin: 0; color: var(--muted); }
+  @media (max-width: 850px) {
+    main { background: var(--paper); }
+    .support { display: block; width: 100%; }
+    .support section { padding: 2.75rem 1.5rem; }
+    section:first-child { background: var(--forest); }
+  }
+</style>

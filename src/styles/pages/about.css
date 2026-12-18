@@ -1708,12 +1708,15 @@ h3 {
  gap: clamp(2.5rem, 7vw, 7rem);
  align-items: start;
 }
-.about-hero h1 {
- max-width: 12ch;
+.about-principles h1,
+.about-hero-grid h2 {
+ text-wrap: balance;
  margin: 0;
- font-size: clamp(2.8rem, 5.4vw, 5.25rem);
- line-height: 0.98;
- letter-spacing: -0.045em;
+ font-size: clamp(1.9rem, 3.25vw, 3.25rem);
+ line-height: 1.08;
+}
+.about-principles h1 {
+ margin-bottom: clamp(1.75rem, 3vw, 3rem);
 }
 .about-hero-copy {
  border-left: 1px solid rgba(40, 49, 38, 0.24);
@@ -1726,10 +1729,8 @@ h3 {
  font-size: clamp(1.04rem, 1.35vw, 1.22rem);
  line-height: 1.7;
 }
-.about-hero-copy p:first-child {
- font-weight: 700;
- color: var(--green);
-}
+.about-hero-copy { align-self: center; }
+.about-hero-copy p { margin: 0; }
 .purpose-grid h2,
 .about-model-grid h2,
 .about-cta-grid h2 {
@@ -1757,8 +1758,20 @@ h3 {
  border-bottom: 1px solid rgba(40, 49, 38, 0.18);
  background: rgba(255,255,255,0.42);
 }
-.about-card h3 {
- max-width: 16ch;
+.about-card:nth-child(1) {
+ background-color: rgba(69, 112, 74, 0.18);
+}
+.about-card:nth-child(3) {
+ background-color: rgba(160, 69, 51, 0.15);
+}
+.about-card:nth-child(4) {
+ background-color: rgba(66, 75, 82, 0.15);
+}
+.about-card h2 {
+ font: 700 1.1rem/1.25 var(--body);
+ letter-spacing: normal;
+ margin-bottom: 1rem;
+ max-width: none;
  margin-top: 0;
 }
 .about-card p {
@@ -1807,29 +1820,15 @@ h3 {
 
 
 
-.vision-copy {
- max-width: 38rem;
- align-self: end;
-}
-.vision-copy p {
- margin: 0;
- font-size: clamp(1.02rem, 1.28vw, 1.18rem);
- line-height: 1.7;
-}
-.about-principles .section-heading {
- display: grid;
- grid-template-columns: minmax(0, 1.05fr) minmax(18rem, 0.95fr);
- gap: clamp(2.5rem, 7vw, 7rem);
- align-items: end;
-}
+
 .about-cta {
  padding-top: clamp(3.5rem, 6vw, 5.5rem);
  padding-bottom: clamp(3.5rem, 6vw, 5.5rem);
 }
-@media (max-width: 800px) {
- .about-principles .section-heading {
-  grid-template-columns: 1fr;
-  gap: 1.5rem;
- }
-}
 
+
+
+.about-card p + p { margin-top: 1rem; }
+@media (max-width: 960px) {
+  .about-principles .about-card-grid { grid-template-columns: 1fr; }
+}
