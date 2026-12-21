@@ -217,29 +217,6 @@ h3 {
     0%, 100% { opacity: 0; }
     33.333333%, 66.666667% { opacity: 1; }
   }
-
-  @supports (animation-timeline: view()) and (animation-range: exit 0% exit 100%) {
-    .hero {
-      view-timeline-name: --waterfall;
-    }
-
-    .hero::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: -1;
-      background: var(--forest);
-      pointer-events: none;
-      animation: waterfall-shade auto linear both;
-      animation-timeline: --waterfall;
-      animation-range: exit 0% exit 95%;
-    }
-
-    @keyframes waterfall-shade {
-      from { opacity: 0; }
-      to { opacity: 1; }
-    }
-  }
 }
 
 .hero-overlay {
