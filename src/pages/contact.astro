@@ -1,4 +1,5 @@
 ---
+import InquiryForm from '../components/InquiryForm.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -22,20 +23,25 @@ import '../styles/pages/contact.css';
 </div>
 </div>
 </section>
-<section aria-labelledby="contact-details-title" class="contact-details section">
-<div class="shell contact-detail-grid">
-<article>
-<p class="section-label">Useful context</p>
-<h2 id="contact-details-title">A short project description is enough to begin.</h2>
-<p>Include the project need, location, intended partners, approximate timeline, and expected products when known. Early-stage ideas are also welcome.</p>
-</article>
-<article>
-<p class="section-label">Meeting availability</p>
-<h2>Regional and remote meetings.</h2>
-<p>Epoch can meet in person to discuss project ideas in the Southwest and Oklahoma. Remote meetings are available for work elsewhere.</p>
-</article>
-</div>
+<section class="section" aria-labelledby="contact-details-title">
+  <div class="shell inquiry-layout">
+    <div>
+      <p class="section-label">Project inquiry</p>
+      <h2 id="contact-details-title">A short description is enough to begin.</h2>
+      <p>Tell us what you need and where the work would take place. Include partners, timing, and expected products if known. Early-stage ideas are welcome.</p>
+      <p class="section-label meetings">Meeting availability</p>
+      <p>We meet in person in the Southwest and Oklahoma, and remotely elsewhere.</p>
+    </div>
+    <InquiryForm />
+  </div>
 </section>
+<style>
+  .inquiry-layout { display:grid; grid-template-columns: 4fr 6fr; gap:clamp(2rem,5vw,5rem); align-items:start; }
+  .inquiry-layout :global(form) { border:1px solid var(--line); background:var(--white); }
+  .inquiry-layout :global(input), .inquiry-layout :global(textarea) { background:var(--paper); }
+  .meetings { margin-top:2rem; }
+  @media(max-width:800px) { .inquiry-layout { grid-template-columns:minmax(0,1fr); } }
+</style>
 </main>
   <SiteFooter />
 </BaseLayout>

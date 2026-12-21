@@ -1,0 +1,16 @@
+<form aria-label="Project inquiry" action="/success/" class="contact-form" data-netlify="true" method="POST" name="project-inquiry" netlify-honeypot="bot-field">
+<input name="form-name" type="hidden" value="project-inquiry"/><p class="hidden-field" hidden><label>Do not fill this out: <input name="bot-field"/></label></p>
+<div class="field-pair"><label>Name<input autocomplete="name" name="name" required="" type="text"/></label><label>Email<input autocomplete="email" name="email" required="" type="email"/></label></div>
+<label>Organization (optional)<input autocomplete="organization" name="organization" type="text"/></label>
+<label>Project or partnership need<textarea name="message" required="" rows="5"></textarea></label>
+<button class="button button-form" type="submit">Send inquiry</button>
+</form>
+<style>
+  .contact-form, label, input, textarea { min-width: 0; }
+  .contact-form { align-content: start; }
+  .contact-form input, .contact-form textarea { font: 400 1rem/1.45 var(--body); }
+  textarea { resize: vertical; }
+  .button-form { cursor: pointer; }
+  @media(max-width: 960px) { .field-pair { grid-template-columns: 1fr; } }
+  @media(max-width: 480px) { .contact-form { padding: 1.2rem; } }
+</style>

@@ -1,4 +1,5 @@
 ---
+import InquiryForm from '../components/InquiryForm.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -15,35 +16,35 @@ import '../styles/pages/index.css';
 <p class="eyebrow hero-eyebrow">Applied ecology, ethnobiology, indigenous knowledge</p>
 <h1 id="hero-title">Practical ecological science grounded in place and relationships.</h1>
 <p class="hero-lede">Epoch EthnoEcology supports Tribes, agencies, researchers, and conservation partners through Indigenous Knowledge research, ecological modeling, wildlife management, and technical project development.</p>
-<div class="hero-actions"><a class="button button-primary" href="/contact/">Discuss a project</a><a class="text-link light-link" href="/services/">Explore services <span aria-hidden="true">↓</span></a></div>
+<div class="hero-actions"><a class="button button-primary" href="/contact/">Discuss a project</a><a class="text-link light-link" href="/services/">Explore services <span aria-hidden="true">&rarr;</span></a></div>
 </div>
 </section>
 <section aria-labelledby="intro-title" class="intro section shell" id="about">
 <p class="section-label">What we do</p>
 <div class="intro-grid">
-<h2 id="intro-title">Research and technical capacity across knowledge systems.</h2>
-<div class="intro-copy"><p>Epoch EthnoEcology is a Mvskoke-owned consulting and research firm working at the intersection of ecological science, ethnobiology, and wildlife management.</p><p>We develop rigorous, practical work for projects that require scientific analysis, cultural and historical understanding, or coordination across Tribal, academic, agency, and conservation settings.</p></div>
+<h2 id="intro-title">Research for wildlife and habitat management.</h2>
+<div class="intro-copy"><p>Epoch EthnoEcology is a Mvskoke-owned consulting and research firm working at the intersection of ecological science, ethnobiology, and wildlife management.</p><p>We help partners document species histories, assess habitat, and compare management options.</p></div>
 </div>
 </section>
 <section aria-labelledby="services-title" class="services section" id="services"><div class="shell">
-<div class="section-heading"><div><p class="section-label">Core services</p><h2 id="services-title">Focused expertise, integrated when the project requires it.</h2></div><p>Services can be structured as stand-alone technical scopes, grant-funded partnerships, subcontracts, or coordinated multidisciplinary projects.</p></div>
+<div class="section-heading"><div><p class="section-label">Core services</p><h2 id="services-title">Work with us on one service or combine several.</h2></div><p>We work through direct contracts, subcontracts, and grant-funded partnerships.</p></div>
 <div class="service-grid">
-<article class="service-card service-card--image">
+<a class="service-card service-card--image" href="/services/#service-01" aria-labelledby="service-01-title">
 <img alt="" aria-hidden="true" class="service-card-image service-card-image--01" decoding="async" loading="lazy" src="/images/service-01-ik.webp"/>
-<div class="service-card-content"><h3>Indigenous Knowledge &amp; Ethnobiology</h3><p>Community-engaged research, ethnographic indigenous-language interviews, historical synthesis, and culturally responsible documentation of relationships among people, species, and places.</p></div>
-</article>
-<article class="service-card service-card--image">
+<div class="service-card-content"><h3 id="service-01-title">Ethnobiology <span aria-hidden="true">&rarr;</span></h3><p>Ethnographic interviews in Indigenous languages, historical and archival research, and documentation of cultural relationships with species and ecosystems.</p></div>
+</a>
+<a class="service-card service-card--image" href="/services/#service-02" aria-labelledby="service-02-title">
 <img alt="" aria-hidden="true" class="service-card-image service-card-image--02" decoding="async" loading="lazy" src="/images/service-02-modeling.webp"/>
-<div class="service-card-content"><h3>Ecological Modeling &amp; Spatial Analysis</h3><p>Species distribution modeling, habitat and recovery analysis, GIS, rangeland state and transition simulation modeling, and spatial data synthesis.</p></div>
-</article>
-<article class="service-card service-card--image">
+<div class="service-card-content"><h3 id="service-02-title">Ecological Modeling <span aria-hidden="true">&rarr;</span></h3><p>Geospatial analysis, GIS data integration, remote sensing, species distribution modeling, state-and-transition simulation modeling, and Bayesian network modeling.</p></div>
+</a>
+<a class="service-card service-card--image" href="/services/#service-03" aria-labelledby="service-03-title">
 <img alt="" aria-hidden="true" class="service-card-image service-card-image--03" decoding="async" loading="lazy" src="/images/service-03-wildlife.webp"/>
-<div class="service-card-content"><h3>Wildlife &amp; Natural Resource Management</h3><p>Game and sensitive-species research, conservation planning, biological review, structured decision making, scenario planning, and technical assistance for Tribal and public-resource programs.</p></div>
-</article>
-<article class="service-card service-card--image">
+<div class="service-card-content"><h3 id="service-03-title">Wildlife &amp; Natural Resource Management <span aria-hidden="true">&rarr;</span></h3><p>Game and sensitive-species management, conservation planning, facilitated structured decision-making, scenario planning, habitat restoration, and adaptive management.</p></div>
+</a>
+<a class="service-card service-card--image" href="/experience/#:~:text=Biological%20clearance%20review%20on%20the%20Navajo%20Nation" aria-labelledby="service-04-title">
 <img alt="" aria-hidden="true" class="service-card-image service-card-image--04" decoding="async" loading="lazy" src="/images/service-04-project-development.webp"/>
-<div class="service-card-content"><h3>Research, Reporting &amp; Project Development</h3><p>Grant and proposal development, study design, technical reports, scientific manuscripts, partnership coordination, and deliverable-focused project management.</p></div>
-</article>
+<div class="service-card-content"><h3 id="service-04-title">Environmental Compliance <span aria-hidden="true">&rarr;</span></h3><p>Biological evaluations, sensitive-species screening, field assessments, environmental impact analysis, mitigation plans, and regulatory compliance support.</p></div>
+</a>
 </div>
 </div></section>
 <section aria-labelledby="approach-title" class="approach section" id="approach"><div class="shell approach-grid">
@@ -61,26 +62,24 @@ import '../styles/pages/index.css';
 <section aria-labelledby="partners-title" class="partners section"><div class="shell"><p class="section-label">Who we work with</p><h2 id="partners-title">Built for collaborative environmental work.</h2><div class="partner-row" role="list"><span role="listitem">Tribal governments and programs</span><span role="listitem">Federal and state agencies</span><span role="listitem">Universities and research teams</span><span role="listitem">Conservation and consulting partners</span></div></div></section>
 <section aria-labelledby="contact-title" class="contact section" id="contact"><div class="shell contact-grid">
 <div class="contact-intro"><p class="section-label light">Start a conversation</p><h2 id="contact-title">Have a project, proposal, or partnership in mind?</h2><p>Share the basic need, location, intended partners, timeline, and expected products. Epoch can help define a practical scope and determine the right role.</p><a class="contact-email" href="mailto:Chako@EpochEthnoEcology.com">Chako@EpochEthnoEcology.com</a></div>
-<form action="/success/" class="contact-form" data-netlify="true" method="POST" name="project-inquiry" netlify-honeypot="bot-field">
-<input name="form-name" type="hidden" value="project-inquiry"/><p class="hidden-field"><label>Do not fill this out: <input name="bot-field"/></label></p>
-<div class="field-pair"><label>Name<input autocomplete="name" name="name" required="" type="text"/></label><label>Email<input autocomplete="email" name="email" required="" type="email"/></label></div>
-<label>Organization<input autocomplete="organization" name="organization" type="text"/></label>
-<label>Project or partnership need<textarea name="message" required="" rows="5"></textarea></label>
-<button class="button button-form" type="submit">Send inquiry</button><p class="form-note">Prefer direct email? <a href="mailto:Chako@EpochEthnoEcology.com">Chako@EpochEthnoEcology.com</a></p>
-</form>
+<InquiryForm />
 </div></section>
 </main>
   <SiteFooter />
 </BaseLayout>
 
 <style>
+  .service-card:focus-visible { outline: 3px solid var(--ochre); outline-offset: 3px; }
+  .service-card:is(:hover, :focus-visible) h3 { text-decoration: underline; text-underline-offset: .18em; }
+  .service-card h3 span { color: #efd199; }
+
   /* Homepage service-card image treatments. Kept here so this page update
      does not require changing the shared page stylesheet. */
   .service-card.service-card--image {
     position: relative;
     min-height: 360px;
     display: flex;
-    align-items: flex-end;
+    align-items: stretch;
     overflow: hidden;
     isolation: isolate;
     color: var(--white);
@@ -123,10 +122,15 @@ import '../styles/pages/index.css';
     position: relative;
     z-index: 1;
     width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-width: 0;
   }
 
   .service-card.service-card--image h3 {
-    max-width: 430px;
+    max-width: none;
+    margin-bottom: 2rem;
     color: var(--white);
     text-shadow: 0 1px 12px rgba(0, 0, 0, 0.22);
   }
